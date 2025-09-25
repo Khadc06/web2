@@ -122,15 +122,21 @@ header {
 
     /* Content */
     .content {
-      flex: 1;
-    }
+  flex: 1;
+  max-width: 100%;       /* ép không vượt khung */
+  box-sizing: border-box;
+  overflow-x: hidden;    /* chặn tràn ngang */
+}
+
    .banner {
   background: url("images/img1.png") no-repeat center/cover;
-  width: 100%;       /* dùng % thay vì vw */
+  width: 100%;        /* sửa lại 100% để fit màn hình */
+  max-width: 100%;
   height: 600px;
   border-radius: 0;
   margin: 0;
 }
+
 
     .section {
       margin-bottom: 40px;
