@@ -238,7 +238,42 @@ footer a:hover {
 footer i {
   margin-right: 8px;
 }
+  /* Responsive cho tablet và điện thoại */
+  @media (max-width: 1024px) {
+    .container {
+      flex-direction: column; /* sidebar xuống dưới content */
+    }
+    .sidebar {
+      width: 100%; /* chiếm toàn bộ ngang */
+      margin-bottom: 20px;
+    }
+    .reviews-container {
+      grid-template-columns: 1fr 1fr; /* tablet còn 2 cột */
+    }
+  }
 
+  @media (max-width: 768px) {
+    .reviews-container {
+      grid-template-columns: 1fr; /* điện thoại chỉ còn 1 cột */
+    }
+    .books {
+      grid-template-columns: 1fr 1fr; /* sách hiển thị 2 cột */
+    }
+    .book img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  @media (max-width: 480px) {
+    nav a {
+      display: block;
+      margin: 10px 0;
+    }
+    .books {
+      grid-template-columns: 1fr; /* nhỏ quá thì chỉ 1 cột */
+    }
+  }
   </style>
 </head>
 <body>
